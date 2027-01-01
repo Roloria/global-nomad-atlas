@@ -1,8 +1,8 @@
 {
   "base": "USD",
   "target": "CNY",
-  "rate": 6.73552,
-  "updated_at": "2026-09-04",
+  "rate": 6.676298,
+  "updated_at": "2027-01-01",
   "source": "open.er-api.com",
   "note": "auto-updated by GitHub Action · schedule: monthly (0 0 1 * *)"
 }
